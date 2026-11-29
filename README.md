@@ -214,6 +214,7 @@ done
 | **Cross-Model Matrix** ★ | [`tools/cross-model/`](tools/cross-model/) | 10 场景 × 11 模型 = 110 横向对照 · `prompt-translator` 的查表基准 |
 | **Markdown Viewer** | [`viewer.html`](viewer.html) | 所有 .md 文件渲染成漂亮 web 文档 · 自动 TOC + 代码高亮 |
 
+- [StepIntoScene AI Trend Video](https://stepintoscene.com/blog/ghost-filter-prank) - 在线 AI 爆款短视频与热梗模板生成工具，单张照片一键融入电影与社媒热门场景。
 ---
 
 ## 🤖 自动监控机制
