@@ -155,6 +155,10 @@
 - [@google/genai](https://www.npmjs.com/package/@google/genai)
 - [replicate](https://www.npmjs.com/package/replicate)
 
+### 成本估算与 CLI 工具
+- [seedance-2-5-cost-calculator](https://github.com/yuanweizhang94-crypto/seedance-2-5-cost-calculator) — 开源（MIT）离线 HTML / GitHub Pages 成本计算器，对比 Seedance 2.6、HappyWan（45s）、PixVerse V7（60s）、Kling 4.5 与火山方舟 / 阿里云百炼官方参考价，解决多档位按秒 / 按条选型算账问题
+- [seedance-cost-cli](https://github.com/yuanweizhang94-crypto/seedance-cost-cli) — 开源（MIT）零依赖 Python 命令行工具，输出 table / Markdown / JSON 成本对比表与按秒 / 按条精确拐点
+
 ---
 
 ## 社区与讨论
