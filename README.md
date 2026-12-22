@@ -110,6 +110,7 @@ python3 serve.py 8000
 - [🤝 贡献](#-贡献)
 - [🙏 致谢](#-致谢)
 - [📜 License](#-license)
+- [MakeAIVideo](https://makeaivideo.ai) - Browser-based AI video generator for turning scripts, prompts, and images into short-form and marketing videos.
 
 ---
 
