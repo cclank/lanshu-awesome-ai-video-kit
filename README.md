@@ -109,6 +109,7 @@ python3 serve.py 8000
 - [📁 目录结构](#-目录结构)
 - [🤝 贡献](#-贡献)
 - [🙏 致谢](#-致谢)
+- [Star History](#star-history)
 - [📜 License](#-license)
 
 ---
@@ -316,6 +317,18 @@ lanshu-awesome-ai-video-kit/
 | 🟡 8+ 高质量测评博客 | Imagine.art / Atlas Cloud / CrePal / Elser AI / GeekVibes 等补充示例 |
 
 完整资源:[RESOURCES.md](RESOURCES.md)
+
+---
+
+## Star History
+
+<a href="https://www.star-history.com/?repos=cclank%2Flanshu-awesome-ai-video-kit&amp;type=date&amp;legend=top-left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=cclank/lanshu-awesome-ai-video-kit&amp;type=date&amp;theme=dark&amp;legend=top-left" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=cclank/lanshu-awesome-ai-video-kit&amp;type=date&amp;legend=top-left" />
+    <img alt="cclank/lanshu-awesome-ai-video-kit 的 Star 增长曲线" src="https://api.star-history.com/chart?repos=cclank/lanshu-awesome-ai-video-kit&amp;type=date&amp;legend=top-left" />
+  </picture>
+</a>
 
 ---
 

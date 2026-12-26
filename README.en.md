@@ -72,6 +72,7 @@ Structured into 4 categories of practical resources:
 - [📁 Directory Structure](#-directory-structure)
 - [🤝 Contributing](#-contributing)
 - [🙏 Credits](#-credits)
+- [Star History](#star-history)
 - [📜 License](#-license)
 
 ---
@@ -317,6 +318,18 @@ This repo's content draws from these **excellent sources** (in contribution orde
 | 🟡 8 community blogs | Imagine.art / Elser AI / CyberLink / GeekVibes / vicsee / Atlas Cloud / CrePal / UlazAI / VEED / SeaArt — supplementary examples + cross-model comparison |
 
 More: [RESOURCES.md](RESOURCES.md)
+
+---
+
+## Star History
+
+<a href="https://www.star-history.com/?repos=cclank%2Flanshu-awesome-ai-video-kit&amp;type=date&amp;legend=top-left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=cclank/lanshu-awesome-ai-video-kit&amp;type=date&amp;theme=dark&amp;legend=top-left" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=cclank/lanshu-awesome-ai-video-kit&amp;type=date&amp;legend=top-left" />
+    <img alt="Star History for cclank/lanshu-awesome-ai-video-kit" src="https://api.star-history.com/chart?repos=cclank/lanshu-awesome-ai-video-kit&amp;type=date&amp;legend=top-left" />
+  </picture>
+</a>
 
 ---
 
