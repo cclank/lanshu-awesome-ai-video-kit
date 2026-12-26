@@ -155,6 +155,9 @@
 - [@google/genai](https://www.npmjs.com/package/@google/genai)
 - [replicate](https://www.npmjs.com/package/replicate)
 
+### 成本估算与 3D 预演验收工具
+- **[cn-ai-video-model-cost-guide](https://github.com/simonsxxs/cn-ai-video-model-cost-guide)** — MIT 开源零依赖 Python 多模态视频成本估算脚本 + 6 大视频模型（Seedance / Kling / Vidu / MiniMax / Wan / MU Video）按秒与按次计费口径对照及 3D 白模预演 8 项验收清单，解决多模型拆单算账与返工倍数估算问题
+
 ---
 
 ## 社区与讨论
