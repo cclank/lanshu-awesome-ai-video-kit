@@ -155,6 +155,10 @@
 - [@google/genai](https://www.npmjs.com/package/@google/genai)
 - [replicate](https://www.npmjs.com/package/replicate)
 
+### 漫剧工作台、MCP 与成本估算工具
+- [ywave-studio-kit](https://github.com/yuanweizhang94-crypto/ywave-studio-kit) — 开源（MIT）一帧漫剧工坊：零安装 [GitHub Pages 批量漫剧分镜工作台](https://yuanweizhang94-crypto.github.io/ywave-studio-kit/) + 11 工具可执行 Node.js MCP Server + 断点续跑批量 CLI + `ywave-drama-pipeline` 全链路 Agent Skill，支持 Seedance 2.6、HappyWan 45s、Kling 4.5、去字幕、4K 超分与 Seed Audio 1.5，默认兼容 `yw.ljvideo.cn`、`studio.imzyw.com` 及任意 Open v1 端点
+- [ywave-ai-video-mcp](https://github.com/yuanweizhang94-crypto/ywave-ai-video-mcp) — 开源（MIT）零依赖 Node.js MCP Server（v2.0.0，11 工具）：支持 Seedance 2.6 / HappyWan / Kling 4.5 / PixVerse V7 实时比价、12h 健康度路由、短剧预算测算与直接生图 / 生视频 / 配音 / 超分执行
+
 ---
 
 ## 社区与讨论
