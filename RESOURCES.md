@@ -170,6 +170,7 @@
 - **本仓库 [skills/](skills/)** — 5 个 Claude Code Skill 自动生成提示词
 - **OpenAI Playground** — Sora 在线体验
 - **Replicate Playground** — 多模型快速对比
+- [NENE Video Claude Motion](https://nene.video/claude-motion) — 免登录浏览器 60fps 代码动效与零鉴权远程 MCP（`https://mcp.nene.video/mcp`），支持 MP4 / VP9 Alpha WebM 导出与免费关键帧预览
 - **AlchemyStudio / Leonardo.Ai** — 集成多模型 + 提示词市场
 
 ---
