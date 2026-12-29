@@ -92,6 +92,7 @@
 - [film.fun · LTX-2 Prompting Guide](https://www.film.fun/articles/ltx-2-prompting-guide) ⭐ 含 screenplay 格式样板
 - [VEED · LTX-Video Prompting Guide](https://www.veed.io/learn/ltx-video-prompting-guide)
 - [Modal Cloud 一键部署](https://modal.com/docs/examples/ltx)
+- [Phosphene (MIT 开源 Mac 本地 MLX 工作室)](https://phosphene.video/zh/) — 100% 离线在 Apple Silicon Mac 上运行 LTX-2.5、Hailuo H3、Ming-Image 与音频模型，v5.2.26 起原生支持 ModelScope / hf-mirror.com 镜像与断点续传，附 [20 款芯片 CC-BY-4.0 中文实测基准](https://phosphene.video/zh/benchmarks/)
 
 ### Mochi 1（Genmo / 开源 Apache 2.0）
 - [GitHub · genmoai/mochi](https://github.com/genmoai/mochi) ⭐ 官方仓库
